@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="96dp"
+    android:viewportWidth="72"
+    android:viewportHeight="96">
+
+    <!-- Background rectangle -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M0,0 H72 V96 H0 Z"/>
+
+    <!-- Simple film-reel icon (circle) -->
+    <path
+        android:fillColor="#757575"
+        android:pathData="M36,30 m-18,0 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0"/>
+
+    <!-- Bottom placeholder bar -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M10,72 H62 V80 H10 Z"/>
+
+</vector>

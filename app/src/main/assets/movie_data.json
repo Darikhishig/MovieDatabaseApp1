@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi / Thriller",
+    "poster": "poster_inception"
+  },
+  {
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "poster": "poster_dark_knight"
+  },
+  {
+    "title": "",
+    "year": 1994,
+    "genre": "Drama",
+    "poster": "poster_shawshank"
+  },
+  {
+    "title": "Interstellar",
+    "year": "not_a_year",
+    "genre": "Sci-Fi",
+    "poster": "poster_interstellar"
+  },
+  {
+    "title": "The Godfather",
+    "year": 1972,
+    "poster": "poster_godfather"
+  },
+  {
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "genre": "Crime",
+    "poster": null
+  },
+  {
+    "title": "The Matrix",
+    "year": 9999,
+    "genre": "Action / Sci-Fi",
+    "poster": "poster_matrix"
+  },
+  {
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": "Drama / Romance",
+    "poster": "poster_forrest_gump"
+  },
+  "this_is_not_a_valid_movie_object",
+  {
+    "title": "Fight Club",
+    "year": 1999,
+    "genre": "Drama / Thriller",
+    "poster": "poster_fight_club"
+  }
+]
